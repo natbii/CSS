@@ -18,3 +18,110 @@
     background-color: rgb(48, 31, 65);
     color:bisque
  }
+
+ /* 
+1. Basicos
+Selector univerdal: selecciona todoslos elementos de html. Se utilza un *, y generalmente se usa para hacer un resset de los estilos por default.
+Selector de elemento: selecciona in tipo de elemento html simplemente por su nombre.
+
+  */
+
+   * {
+           /* border: 2px solid rebeccapurple; */
+    }
+
+    h1 {
+       color: rgb(139, 107, 165);
+    }
+
+    li {
+    color: rgb(208, 80, 224);
+    }
+
+    /* 
+    2. Selectores de calse & Id
+
+    Seleccionan los elementos de html que tienen definida una clase o un id en sus atributos.
+
+    clase: se usa la anotación de punto:  .nombre-clase
+    id: se usa la notación de numeral: #nombreId
+    */
+
+    .awaawaaawa {
+        background-color: rgb(153, 125, 179);
+    }
+
+    #uwuwuwuwuwu {
+        color: rgb(103, 50, 153);
+        font-size: 48px;
+    }
+
+    .frase  {
+        color: rgb(73, 42, 102);
+        font-family: 'Times New Roman', Times, serif;
+    }
+
+    #cachubis {
+        background-color: blanchedalmond;
+    }
+
+    /* 
+    Selectores combinados
+
+    Decendientes. Seleccinan elementos dentro de otros elementos
+
+    selector selector-interno   {
+    ...
+        }
+    */
+
+    section h2 {
+        color: rgb(10, 30, 66);
+    }
+
+    body .galeria  {
+        background-color: cornflowerblue;
+    }
+
+    .galeria .Monster {
+        background-color: beige;
+    }
+       
+/* 
+    hijos directos
+    selecciona los elemetos que son hijos directos de un elemento padre
+
+    selector > selector-hijo {
+    ...
+    }
+*/
+
+.Monster > li  {
+    border: 1px dashed blueviolet;
+    text-align: center;
+}
+
+/* 
+    elemento adyacente. Selecciona el primer elemento inmediato despúes de otro elemento. Es decir su hermano inmediato.
+
+    elemento + elemento adyacente {
+    ...
+    }
+
+*/
+
+.primero + li {
+    font-size: 2rem;
+    color: crimson;
+}
+
+/* 
+    hermanos general. selecciona todos los elementos 
+    elemento ~ elementohermano {
+    }
+*/
+
+.primero ~ li {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-decoration: wavy;
+}

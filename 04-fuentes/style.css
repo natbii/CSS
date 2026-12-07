@@ -1,0 +1,85 @@
+/*
+
+Fuentes
+las funtes son un aspecto fundamental en el diseño web, influye en la estetica, legibilidad y jeararquia visual.
+
+Para definir una familia tipográfica en CSS usamos la siguiente propiedad:
+
+font-family: "Nombre de la fuente";
+
+1. Web Safe Fonts (fuentes web seguras)
+
+son tipografías predeterminadas y que se puede usar en cualquier dispositivo, sistema operativo o navegador web.
+
+por estilo o categoría. palabra clave o keywords para asignarla.
+    -serief
+    -sans-serief
+    -mono
+    -cursive
+    -fantasy
+
+Por nombre de la familia tipografica
+    -arial
+    -"times new roman"
+    -verdana
+    -tahoma
+    -...
+
+se sule dar mas de un valor a la propiedad de font-family.
+cuando esto ocurre se deben separar por una coma (,)
+
+si el nombre de una familia tipografica tiene más de una palabra se encierra entre comillas ""
+*/
+
+body {
+    font-family: serif; /*Default del user-agent*/
+    font-family: sans-serif;
+    font-family: monospace;
+    font-family: cursive;
+    font-family: fantasy;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Times New Roman', Times, serif;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+/*
+
+2.fuentes personalisadas
+
+son fuentes que nosotros elegimos de acuerdo al estilo de la web o a los lineamientos de la marca gráfica.
+
+-fuentes externas: se llaman a través de recursos en línea o servidores remotos, por ejemplo: Google fonts}
+-fuentes internas: se llaman a través de nuestras carpetas o servidor propio, necesitamos los archivos de cada fuente.
+*/
+
+h2 {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*
+
+Llamamos a nuestra tipografía interna con la sentencia
+
+@font-face {
+    font-family: iknow;
+    src: url("ubicación.formato") , format ("format");
+}
+
+*/
+
+@font-face {
+    font-family: iknow;
+    src: url(./iknowaghost.ttf), format("ttf");
+}
+
+p {
+    font-family: iknow;
+}
